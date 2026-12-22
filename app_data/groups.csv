@@ -1,0 +1,9 @@
+city,experiment_group,users,night_orders,night_margin
+Bengaluru,control,7119,4731,292520.9698
+Bengaluru,free_delivery,7255,5339,204863.3074
+Gurugram,control,3798,2385,145672.1082
+Gurugram,free_delivery,3729,2854,104147.94
+Hyderabad,control,3731,2406,152246.062
+Hyderabad,free_delivery,3727,2655,99057.7636
+Mumbai,control,6254,4067,251878.85020000002
+Mumbai,free_delivery,6387,4906,178899.5692

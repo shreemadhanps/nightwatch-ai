@@ -1,0 +1,63 @@
+side,claim,test,result,holds
+CFO,Night delivery loses money,"all 8 weeks, ignore refunds",-631513.4296,True
+CFO,Hyderabad loses most per night order,"all 8 weeks, ignore refunds",Hyderabad,True
+Growth,Bengaluru makes money with a Rs 25 fee,"all 8 weeks, ignore refunds",75430,True
+Growth,Mumbai makes money with a Rs 25 fee,"all 8 weeks, ignore refunds",-6086,False
+Growth,Free delivery raises night profit,"all 8 weeks, ignore refunds",-31.0%,False
+CFO,Night delivery loses money,"all 8 weeks, lose margin on refunds",-714893.0512,True
+CFO,Hyderabad loses most per night order,"all 8 weeks, lose margin on refunds",Hyderabad,True
+Growth,Bengaluru makes money with a Rs 25 fee,"all 8 weeks, lose margin on refunds",46640,True
+Growth,Mumbai makes money with a Rs 25 fee,"all 8 weeks, lose margin on refunds",-30530,False
+Growth,Free delivery raises night profit,"all 8 weeks, lose margin on refunds",-33.1%,False
+CFO,Night delivery loses money,"all 8 weeks, lose full refund",-1010511.7096,True
+CFO,Hyderabad loses most per night order,"all 8 weeks, lose full refund",Hyderabad,True
+Growth,Bengaluru makes money with a Rs 25 fee,"all 8 weeks, lose full refund",-55433,False
+Growth,Mumbai makes money with a Rs 25 fee,"all 8 weeks, lose full refund",-117197,False
+Growth,Free delivery raises night profit,"all 8 weeks, lose full refund",-42.8%,False
+Growth,Free delivery builds a day-time habit,"all 8 weeks, day n",+1.0% (z=1.1),False
+Growth,Free delivery builds a day-time habit,"all 8 weeks, day gmv",+1.4% (z=1.5),False
+Growth,Free delivery builds a day-time habit,"all 8 weeks, day margin",+1.5% (z=1.6),False
+CFO,Night delivery loses money,"first 4 weeks, ignore refunds",-305141.3744,True
+CFO,Hyderabad loses most per night order,"first 4 weeks, ignore refunds",Hyderabad,True
+Growth,Bengaluru makes money with a Rs 25 fee,"first 4 weeks, ignore refunds",42736,True
+Growth,Mumbai makes money with a Rs 25 fee,"first 4 weeks, ignore refunds",-15020,False
+Growth,Free delivery raises night profit,"first 4 weeks, ignore refunds",-26.2%,False
+CFO,Night delivery loses money,"first 4 weeks, lose margin on refunds",-348230.713,True
+CFO,Hyderabad loses most per night order,"first 4 weeks, lose margin on refunds",Hyderabad,True
+Growth,Bengaluru makes money with a Rs 25 fee,"first 4 weeks, lose margin on refunds",27799,True
+Growth,Mumbai makes money with a Rs 25 fee,"first 4 weeks, lose margin on refunds",-26654,False
+Growth,Free delivery raises night profit,"first 4 weeks, lose margin on refunds",-28.8%,False
+CFO,Night delivery loses money,"first 4 weeks, lose full refund",-501002.0044,True
+CFO,Hyderabad loses most per night order,"first 4 weeks, lose full refund",Gurugram,False
+Growth,Bengaluru makes money with a Rs 25 fee,"first 4 weeks, lose full refund",-25160,False
+Growth,Mumbai makes money with a Rs 25 fee,"first 4 weeks, lose full refund",-67903,False
+Growth,Free delivery raises night profit,"first 4 weeks, lose full refund",-40.6%,False
+Growth,Free delivery builds a day-time habit,"first 4 weeks, day n",+0.3% (z=0.3),False
+Growth,Free delivery builds a day-time habit,"first 4 weeks, day gmv",+1.1% (z=1.0),False
+Growth,Free delivery builds a day-time habit,"first 4 weeks, day margin",+1.3% (z=1.2),False
+CFO,Night delivery loses money,"last 4 weeks, ignore refunds",-326372.05519999994,True
+CFO,Hyderabad loses most per night order,"last 4 weeks, ignore refunds",Hyderabad,True
+Growth,Bengaluru makes money with a Rs 25 fee,"last 4 weeks, ignore refunds",32694,True
+Growth,Mumbai makes money with a Rs 25 fee,"last 4 weeks, ignore refunds",8934,True
+Growth,Free delivery raises night profit,"last 4 weeks, ignore refunds",-35.6%,False
+CFO,Night delivery loses money,"last 4 weeks, lose margin on refunds",-366662.3382,True
+CFO,Hyderabad loses most per night order,"last 4 weeks, lose margin on refunds",Hyderabad,True
+Growth,Bengaluru makes money with a Rs 25 fee,"last 4 weeks, lose margin on refunds",18841,True
+Growth,Mumbai makes money with a Rs 25 fee,"last 4 weeks, lose margin on refunds",-3876,False
+Growth,Free delivery raises night profit,"last 4 weeks, lose margin on refunds",-37.4%,False
+CFO,Night delivery loses money,"last 4 weeks, lose full refund",-509509.70519999997,True
+CFO,Hyderabad loses most per night order,"last 4 weeks, lose full refund",Hyderabad,True
+Growth,Bengaluru makes money with a Rs 25 fee,"last 4 weeks, lose full refund",-30273,False
+Growth,Mumbai makes money with a Rs 25 fee,"last 4 weeks, lose full refund",-49294,False
+Growth,Free delivery raises night profit,"last 4 weeks, lose full refund",-45.1%,False
+Growth,Free delivery builds a day-time habit,"last 4 weeks, day n",+1.6% (z=1.5),False
+Growth,Free delivery builds a day-time habit,"last 4 weeks, day gmv",+1.7% (z=1.6),False
+Growth,Free delivery builds a day-time habit,"last 4 weeks, day margin",+1.7% (z=1.5),False
+Growth,Free delivery keeps lifting night orders,week 9,+36.6% (z=8.4),True
+Growth,Free delivery keeps lifting night orders,week 10,+27.2% (z=6.4),True
+Growth,Free delivery keeps lifting night orders,week 11,+12.0% (z=3.0),True
+Growth,Free delivery keeps lifting night orders,week 12,+14.4% (z=3.6),True
+Growth,Free delivery keeps lifting night orders,week 13,+10.2% (z=2.5),True
+Growth,Free delivery keeps lifting night orders,week 14,+12.5% (z=3.1),True
+Growth,Free delivery keeps lifting night orders,week 15,+7.5% (z=1.9),False
+Growth,Free delivery keeps lifting night orders,week 16,-0.0% (z=-0.0),False

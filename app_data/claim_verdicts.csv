@@ -1,0 +1,8 @@
+side,claim,passed,total,verdict
+CFO,Night delivery loses money,9,9,PASS
+CFO,Hyderabad loses most per night order,8,9,PASS
+Growth,Bengaluru makes money with a Rs 25 fee,6,9,HOLD
+Growth,Mumbai makes money with a Rs 25 fee,1,9,BLOCK
+Growth,Free delivery raises night profit,0,9,BLOCK
+Growth,Free delivery builds a day-time habit,0,9,BLOCK
+Growth,Free delivery keeps lifting night orders,6,8,HOLD
