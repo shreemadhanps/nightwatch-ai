@@ -1,4 +1,1 @@
-# NightWatch AI
-AI Debates. Data Investigates. Simulation Estimates. Evidence Decides.
-
-NightWatch AI settles Zippto's midnight delivery debate. A CFO AI and a Growth AI make claims, code tests each claim 9 ways on real order data, and a human approves the final decision.
+NightWatch AI settles Zippto's midnight delivery debate. It tests each CFO and Growth claim 9 ways on real order data and gives PASS, HOLD or BLOCK, with a human approving the final decision.
